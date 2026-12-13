@@ -6,7 +6,8 @@
 
 <p align="center">
   <a href="https://tryklint.ai/?utm_source=github&utm_medium=org_profile"><b>Website</b></a> ·
-  <a href="https://tryklint.ai/docs/agent-setup?utm_source=github&utm_medium=org_profile"><b>Docs</b></a> ·
+  <a href="https://tryklint.ai/docs?utm_source=github&utm_medium=org_profile"><b>Docs</b></a> ·
+  <a href="https://tryklint.ai/docs/agent-setup?utm_source=github&utm_medium=org_profile"><b>Agent setup</b></a> ·
   <a href="https://tryklint.ai/pricing?utm_source=github&utm_medium=org_profile"><b>Pricing</b></a> ·
   <a href="https://x.com/klint_ai"><b>X</b></a> ·
   <a href="https://www.linkedin.com/company/klint-ai/"><b>LinkedIn</b></a> ·
