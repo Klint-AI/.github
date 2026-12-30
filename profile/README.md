@@ -22,7 +22,7 @@
 claude mcp add --transport http klint https://mcp.tryklint.ai/mcp
 ```
 
-Or add `https://mcp.tryklint.ai/mcp` to Claude, ChatGPT, Cursor, VS Code, Codex or [any MCP client](https://tryklint.ai/docs/agent-setup?utm_source=github&utm_medium=org_profile). Free to start with 3,000 credits.
+Or add `https://mcp.tryklint.ai/mcp` to Claude, ChatGPT, Cursor, VS Code, Codex or [any MCP client](https://tryklint.ai/docs/agent-setup?utm_source=github&utm_medium=org_profile). Free to start with 1,500 credits.
 
 ### Open source
 
